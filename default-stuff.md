@@ -1,13 +1,16 @@
 terminal:
   - gnome-terminal
   - tilix
-  - quake
+  - guake
 
 shell:
-  - fish
+  - [fish](https://github.com/fish-shell/fish-shell)
 
 prompt:
   - [sexy-fish-prompt](https://github.com/clerik/sexy-fish-prompt)
+
+ls:
+  - [exa](https://github.com/ogham/exa)
 
 window manager:
   - i3

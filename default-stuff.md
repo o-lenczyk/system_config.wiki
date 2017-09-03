@@ -3,6 +3,12 @@ terminal:
   - tilix
   - quake
 
+shell:
+  - fish
+
+prompt:
+  - [sexy-fish-prompt](https://github.com/clerik/sexy-fish-prompt)
+
 window manager:
   - i3
 
@@ -21,3 +27,5 @@ lock:
 notifications
   - dunst
 
+music:
+  - spotify

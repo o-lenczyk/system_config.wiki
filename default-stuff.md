@@ -3,6 +3,9 @@ terminal:
   - tilix
   - guake
 
+font:
+  - [inconsolata](https://github.com/google/fonts/tree/master/ofl/inconsolata)
+
 shell:
   - [fish](https://github.com/fish-shell/fish-shell)
 

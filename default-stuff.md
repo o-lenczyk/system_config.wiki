@@ -1,5 +1,5 @@
 terminal:
-  - gnome-terminal
+  - [alacritty](https://github.com/jwilm/alacritty)
   - tilix
   - guake
 
@@ -24,14 +24,8 @@ communication:
 text editor:
   - atom
 
-broswer:
-  - chromium
-
 lock:
   - i3lock
 
 notifications
   - dunst
-
-music:
-  - spotify

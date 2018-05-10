@@ -30,3 +30,6 @@ lock:
 
 notifications
   - dunst
+
+background
+  - feh

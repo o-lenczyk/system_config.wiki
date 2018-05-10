@@ -28,8 +28,11 @@ text editor:
 lock:
   - i3lock-fancy
 
-notifications
+notifications:
   - dunst
 
-background
+background:
   - feh
+
+screenshot:
+  - scrot

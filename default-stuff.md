@@ -8,6 +8,7 @@ font:
 
 shell:
   - [fish](https://github.com/fish-shell/fish-shell)
+  - [package manager oh-my-fish](https://github.com/oh-my-fish/oh-my-fish)
 
 prompt:
   - [sexy-fish-prompt](https://github.com/clerik/sexy-fish-prompt)

@@ -16,7 +16,7 @@ ls:
   - [exa](https://github.com/ogham/exa)
 
 window manager:
-  - i3
+  - i3blocks
 
 communication:
   - franz
@@ -25,7 +25,7 @@ text editor:
   - atom
 
 lock:
-  - i3lock
+  - i3lock-fancy
 
 notifications
   - dunst
